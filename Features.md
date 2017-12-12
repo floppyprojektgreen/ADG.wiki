@@ -1,0 +1,15 @@
+## General Features
+- character selection
+
+## Player Features
+- moveing on the board
+- finishing a turn
+- placing fields
+- battle against monsters
+- battle against players
+- teleport around
+- buy items in the shop
+- select weapons in battle
+
+## Gameplay Features
+- system placing beneficial fields
