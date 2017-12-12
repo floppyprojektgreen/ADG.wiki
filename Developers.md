@@ -1,0 +1,16 @@
+## Current Developers
+The current development team of the game with their respectiv main responsibilities where given.
+
+> [Nightsir](https://github.com/Nightsir)  
+> [flurin-g](https://github.com/flurin-g)
+
+## Original Developers
+The original developers of the game. Starting as a student-project with 5 members. Also a rough overview of what they did, this does not mean they were only working in the named field.
+
+name            | responsibilities
+----------------|----------------
+flurin-g | Project Leader, Developer, Audio Engineer
+N/A | Developer, Pixel Artist
+N/A | Developer, Documentation
+Nightsir | UI-Developer, Pixel Artist
+N/A | Developer, Testing
