@@ -1,7 +1,6 @@
-# Adventure Dice Game <img src="https://github.com/floppyprojektgreen/ADG/blob/master/resources/doc/logo.png" height="50">
+## Short Overview
 Adventure Dice Game is a game developed by _**Floppy Projekt Green**_.
 
-## Short Overview
 Adventure Dice Game (ADG) is in its concept a mix of RPG, Pen&Paper and classic board game.
 The game is played on an hexagonal board that will be filled over time. Has a die based fighting system taking inspiration from old Pen&Paper games. Also there is a inspiration from RPGs with different attributes and personalization allowing for different playstyles.
 
