@@ -1,3 +1,5 @@
+The features described here are object to change.
+
 ## General Features
 - character selection
 
