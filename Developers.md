@@ -2,7 +2,7 @@
 The current development team of the game with their respectiv main responsibilities where given.
 
 > [Nightsir](https://github.com/Nightsir)  
-> [flurin-g](https://github.com/flurin-g)
+> [flurin-g](https://github.com/flurin-g)  
 > [Bobotastic](https://github.com/Bobotastic)
 
 ## Original Developers
