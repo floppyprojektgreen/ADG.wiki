@@ -48,7 +48,15 @@ This is what you will see after you chose your characters on the character slect
 
 This is the main game. In this chapter you will get familiar with this screen. Let’s go through it step by step.
 
-On the left side of the screen, there is the menu bar with multiple buttons for what they are used please refer to [Icons](https://github.com/floppyprojektgreen/ADG/wiki/Icons).
+On the left side of the screen, there is the menu bar with multiple buttons. For a general overview of what they do please refer to [Icons](https://github.com/floppyprojektgreen/ADG/wiki/Icons).
+
+Icon | What it does
+---- | -------------
+![Die](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/hud/menu_move.png) | This is the die roll button. When you click this button, the compass on the top left corner will spin. When it stops spinning, your character will move to this direction. Note that you will never land on the field that you left a round ago.
+![Coin Staple](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/hud/menu_shop.png) | This is the shop button. After you moved a field, you can open the shop and buy an item. After you bought an item, the shop will close. You can buy as many items as you can, but you will have to open the shop again every time.
+![Arrows](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/hud/menu_endturn.png) | This is the end turn button. After you made your move and bought what you wanted from the shop, you can and your turn with this button and the next player’s turn starts.
+![Floppy](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/hud/menu_save.png) | This is the save button. When you click it, a window pops up. In this window, you can choose the directory and name where you want to save your game locally on your machine.
+![Door](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/hud/menu_exit.png) | This is the exit button. By pressing this button, you return to the main menu. If you haven’t saved your game then all progress will be lost.
 
 Next to the menu bar on the top there is a compass. As already mentioned in the description of the roll die button, it shows the player in which direction she or he is moving. This compass is the only animated object in the game as of now.
 
