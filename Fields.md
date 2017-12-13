@@ -10,7 +10,7 @@ Icon | Name | What the field does
 
 Icon | Name | What the field does
 ---- | ---- | -------------------
-![Teleporter](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/field/teleport.png) | Teleporter | Teleports the player landing on it to a randam different field, where no other player is standing. The new field will not be invoked.
+![Teleporter](https://github.com/floppyprojektgreen/ADG/blob/master/resources/texture/field/teleporter.png) | Teleporter | Teleports the player landing on it to a randam different field, where no other player is standing. The new field will not be invoked.
 
 ## Negative Fields
 
