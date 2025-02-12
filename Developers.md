@@ -1,7 +1,7 @@
 ## Current Developers
 The current development team of the game with their respectiv main responsibilities where given.
 
-> [Nightsir](https://github.com/Nightsir)  
+> [nightruby-isa](https://github.com/nightruby-isa)  
 > [flurin-g](https://github.com/flurin-g)  
 > [Bobotastic](https://github.com/Bobotastic)  
 > [y-itten](https://github.com/y-itten)
@@ -14,5 +14,5 @@ name            | responsibilities
 flurin-g        | Project Leader, Developer, Audio Engineer
 Bobotastic      | Developer, Pixel Artist
 N/A             | Developer, Documentation
-Nightsir        | UI-Developer, Pixel Artist
+nightruby-isa   | UI-Developer, Pixel Artist
 N/A             | Developer, Testing
